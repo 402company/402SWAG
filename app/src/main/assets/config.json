@@ -1,0 +1,7 @@
+{
+  "host": "10.0.2.2",
+  "port": 4444,
+  "hide_icon": false,
+  "anti_uninstall": true,
+  "keylog": true
+}
